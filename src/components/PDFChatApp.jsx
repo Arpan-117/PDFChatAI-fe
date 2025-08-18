@@ -23,7 +23,7 @@ const PDFChatApp = () => {
   const chatEndRef = useRef(null);
   const canvasRef = useRef(null);
 
-  const API_BASE_URL = 'http://localhost:3001/api';
+  const API_BASE_URL = 'https://pdfchatai-be.onrender.com/api';
 
   // Load PDF.js library
   useEffect(() => {
